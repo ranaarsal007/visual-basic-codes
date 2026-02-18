@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Wajahat Traders\\source\\repos\\bankaccount\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F1B8B822-7603-4BBB-BBF5-A2A9A0D680FF}|bankaccount\\bankaccount.vbproj|c:\\users\\wajahat traders\\source\\repos\\bankaccount\\bankaccount\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{F1B8B822-7603-4BBB-BBF5-A2A9A0D680FF}|bankaccount\\bankaccount.vbproj|solutionrelative:bankaccount\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Module1.vb",
+              "DocumentMoniker": "C:\\Users\\Wajahat Traders\\source\\repos\\bankaccount\\bankaccount\\Module1.vb",
+              "RelativeDocumentMoniker": "bankaccount\\Module1.vb",
+              "ToolTip": "C:\\Users\\Wajahat Traders\\source\\repos\\bankaccount\\bankaccount\\Module1.vb",
+              "RelativeToolTip": "bankaccount\\Module1.vb",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAowBYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-11-05T16:12:17.968Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

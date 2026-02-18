@@ -1,0 +1,11 @@
+C:\Users\Wajahat Traders\source\repos\ConsoleApp18\ConsoleApp18\bin\Debug\ConsoleApp18.exe.config
+C:\Users\Wajahat Traders\source\repos\ConsoleApp18\ConsoleApp18\bin\Debug\ConsoleApp18.exe
+C:\Users\Wajahat Traders\source\repos\ConsoleApp18\ConsoleApp18\bin\Debug\ConsoleApp18.pdb
+C:\Users\Wajahat Traders\source\repos\ConsoleApp18\ConsoleApp18\bin\Debug\ConsoleApp18.xml
+C:\Users\Wajahat Traders\source\repos\ConsoleApp18\ConsoleApp18\obj\Debug\ConsoleApp18.vbproj.AssemblyReference.cache
+C:\Users\Wajahat Traders\source\repos\ConsoleApp18\ConsoleApp18\obj\Debug\ConsoleApp18.Resources.resources
+C:\Users\Wajahat Traders\source\repos\ConsoleApp18\ConsoleApp18\obj\Debug\ConsoleApp18.vbproj.GenerateResource.cache
+C:\Users\Wajahat Traders\source\repos\ConsoleApp18\ConsoleApp18\obj\Debug\ConsoleApp18.vbproj.CoreCompileInputs.cache
+C:\Users\Wajahat Traders\source\repos\ConsoleApp18\ConsoleApp18\obj\Debug\ConsoleApp18.exe
+C:\Users\Wajahat Traders\source\repos\ConsoleApp18\ConsoleApp18\obj\Debug\ConsoleApp18.xml
+C:\Users\Wajahat Traders\source\repos\ConsoleApp18\ConsoleApp18\obj\Debug\ConsoleApp18.pdb

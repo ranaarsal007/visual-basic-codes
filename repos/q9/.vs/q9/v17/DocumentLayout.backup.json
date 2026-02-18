@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Wajahat Traders\\source\\repos\\q9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF479FE-A62B-4C72-AB4D-7A907B5D7CCD}|q9\\q9.vbproj|c:\\users\\wajahat traders\\source\\repos\\q9\\q9\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4BF479FE-A62B-4C72-AB4D-7A907B5D7CCD}|q9\\q9.vbproj|solutionrelative:q9\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Module1.vb",
+              "DocumentMoniker": "C:\\Users\\Wajahat Traders\\source\\repos\\q9\\q9\\Module1.vb",
+              "RelativeDocumentMoniker": "q9\\Module1.vb",
+              "ToolTip": "C:\\Users\\Wajahat Traders\\source\\repos\\q9\\q9\\Module1.vb*",
+              "RelativeToolTip": "q9\\Module1.vb*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-10-29T16:05:46.568Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

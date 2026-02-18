@@ -1,0 +1,11 @@
+C:\Users\Wajahat Traders\source\repos\ConsoleApp21\ConsoleApp21\bin\Debug\ConsoleApp21.exe.config
+C:\Users\Wajahat Traders\source\repos\ConsoleApp21\ConsoleApp21\bin\Debug\ConsoleApp21.exe
+C:\Users\Wajahat Traders\source\repos\ConsoleApp21\ConsoleApp21\bin\Debug\ConsoleApp21.pdb
+C:\Users\Wajahat Traders\source\repos\ConsoleApp21\ConsoleApp21\bin\Debug\ConsoleApp21.xml
+C:\Users\Wajahat Traders\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\ConsoleApp21.vbproj.AssemblyReference.cache
+C:\Users\Wajahat Traders\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\ConsoleApp21.Resources.resources
+C:\Users\Wajahat Traders\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\ConsoleApp21.vbproj.GenerateResource.cache
+C:\Users\Wajahat Traders\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\ConsoleApp21.vbproj.CoreCompileInputs.cache
+C:\Users\Wajahat Traders\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\ConsoleApp21.exe
+C:\Users\Wajahat Traders\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\ConsoleApp21.xml
+C:\Users\Wajahat Traders\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\ConsoleApp21.pdb

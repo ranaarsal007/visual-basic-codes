@@ -1,0 +1,11 @@
+C:\Users\Wajahat Traders\source\repos\q1 vb test\q1 vb test\bin\Debug\q1 vb test.exe.config
+C:\Users\Wajahat Traders\source\repos\q1 vb test\q1 vb test\bin\Debug\q1 vb test.exe
+C:\Users\Wajahat Traders\source\repos\q1 vb test\q1 vb test\bin\Debug\q1 vb test.pdb
+C:\Users\Wajahat Traders\source\repos\q1 vb test\q1 vb test\bin\Debug\q1 vb test.xml
+C:\Users\Wajahat Traders\source\repos\q1 vb test\q1 vb test\obj\Debug\q1 vb test.vbproj.AssemblyReference.cache
+C:\Users\Wajahat Traders\source\repos\q1 vb test\q1 vb test\obj\Debug\q1_vb_test.Resources.resources
+C:\Users\Wajahat Traders\source\repos\q1 vb test\q1 vb test\obj\Debug\q1 vb test.vbproj.GenerateResource.cache
+C:\Users\Wajahat Traders\source\repos\q1 vb test\q1 vb test\obj\Debug\q1 vb test.vbproj.CoreCompileInputs.cache
+C:\Users\Wajahat Traders\source\repos\q1 vb test\q1 vb test\obj\Debug\q1 vb test.exe
+C:\Users\Wajahat Traders\source\repos\q1 vb test\q1 vb test\obj\Debug\q1 vb test.xml
+C:\Users\Wajahat Traders\source\repos\q1 vb test\q1 vb test\obj\Debug\q1 vb test.pdb

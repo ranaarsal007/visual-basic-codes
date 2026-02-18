@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "q 4 mocks", "q 4 mocks\q 4 mocks.vbproj", "{584DF178-822E-4377-BE63-13F2ED1AC21B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{584DF178-822E-4377-BE63-13F2ED1AC21B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{584DF178-822E-4377-BE63-13F2ED1AC21B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{584DF178-822E-4377-BE63-13F2ED1AC21B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{584DF178-822E-4377-BE63-13F2ED1AC21B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {88489C3B-2D95-41BB-8ECB-87FCF26A3B98}
+	EndGlobalSection
+EndGlobal

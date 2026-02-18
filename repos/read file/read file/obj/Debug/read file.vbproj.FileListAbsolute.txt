@@ -1,0 +1,11 @@
+C:\Users\Wajahat Traders\source\repos\read file\read file\bin\Debug\read file.exe.config
+C:\Users\Wajahat Traders\source\repos\read file\read file\bin\Debug\read file.exe
+C:\Users\Wajahat Traders\source\repos\read file\read file\bin\Debug\read file.pdb
+C:\Users\Wajahat Traders\source\repos\read file\read file\bin\Debug\read file.xml
+C:\Users\Wajahat Traders\source\repos\read file\read file\obj\Debug\read file.vbproj.AssemblyReference.cache
+C:\Users\Wajahat Traders\source\repos\read file\read file\obj\Debug\read_file.Resources.resources
+C:\Users\Wajahat Traders\source\repos\read file\read file\obj\Debug\read file.vbproj.GenerateResource.cache
+C:\Users\Wajahat Traders\source\repos\read file\read file\obj\Debug\read file.vbproj.CoreCompileInputs.cache
+C:\Users\Wajahat Traders\source\repos\read file\read file\obj\Debug\read file.exe
+C:\Users\Wajahat Traders\source\repos\read file\read file\obj\Debug\read file.xml
+C:\Users\Wajahat Traders\source\repos\read file\read file\obj\Debug\read file.pdb

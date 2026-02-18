@@ -1,0 +1,59 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Wajahat Traders\\source\\repos\\ConsoleApp35\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE9E58C-991A-49B3-9334-AFF214D288F4}|ConsoleApp35\\ConsoleApp35.vbproj|c:\\users\\wajahat traders\\source\\repos\\consoleapp35\\consoleapp35\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BAE9E58C-991A-49B3-9334-AFF214D288F4}|ConsoleApp35\\ConsoleApp35.vbproj|solutionrelative:consoleapp35\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|ConsoleApp35||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE9E58C-991A-49B3-9334-AFF214D288F4}|ConsoleApp35\\ConsoleApp35.vbproj|c:\\users\\wajahat traders\\source\\repos\\consoleapp35\\consoleapp35\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|f24459fc-e883-4a8e-9da2-aef684f0e1f4"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConsoleApp35",
+              "DocumentMoniker": "C:\\Users\\Wajahat Traders\\source\\repos\\ConsoleApp35\\ConsoleApp35\\ConsoleApp35.vbproj",
+              "RelativeDocumentMoniker": "ConsoleApp35\\ConsoleApp35.vbproj",
+              "ToolTip": "C:\\Users\\Wajahat Traders\\source\\repos\\ConsoleApp35\\ConsoleApp35\\ConsoleApp35.vbproj",
+              "RelativeToolTip": "ConsoleApp35\\ConsoleApp35.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-10-19T08:40:22.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Module1.vb",
+              "DocumentMoniker": "C:\\Users\\Wajahat Traders\\source\\repos\\ConsoleApp35\\ConsoleApp35\\Module1.vb",
+              "RelativeDocumentMoniker": "ConsoleApp35\\Module1.vb",
+              "ToolTip": "C:\\Users\\Wajahat Traders\\source\\repos\\ConsoleApp35\\ConsoleApp35\\Module1.vb*",
+              "RelativeToolTip": "ConsoleApp35\\Module1.vb*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-10-17T16:24:41.206Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

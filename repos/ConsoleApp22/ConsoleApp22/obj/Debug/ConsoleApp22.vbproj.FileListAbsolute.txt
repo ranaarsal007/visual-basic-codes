@@ -1,0 +1,11 @@
+C:\Users\Wajahat Traders\source\repos\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.exe.config
+C:\Users\Wajahat Traders\source\repos\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.exe
+C:\Users\Wajahat Traders\source\repos\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.pdb
+C:\Users\Wajahat Traders\source\repos\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.xml
+C:\Users\Wajahat Traders\source\repos\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.vbproj.AssemblyReference.cache
+C:\Users\Wajahat Traders\source\repos\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.Resources.resources
+C:\Users\Wajahat Traders\source\repos\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.vbproj.GenerateResource.cache
+C:\Users\Wajahat Traders\source\repos\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.vbproj.CoreCompileInputs.cache
+C:\Users\Wajahat Traders\source\repos\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.exe
+C:\Users\Wajahat Traders\source\repos\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.xml
+C:\Users\Wajahat Traders\source\repos\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.pdb

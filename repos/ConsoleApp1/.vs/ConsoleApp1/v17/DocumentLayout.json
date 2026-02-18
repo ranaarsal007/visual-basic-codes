@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Wajahat Traders\\source\\repos\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4970ADD-0778-42CB-B1A8-75FA8E979074}|ConsoleApp1\\ConsoleApp1.vbproj|c:\\users\\wajahat traders\\desktop\\module2 pg 23.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wajahat Traders\\Desktop\\cs program 1 pg23.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Module2 pg 23.vb",
+              "DocumentMoniker": "C:\\Users\\Wajahat Traders\\Desktop\\Module2 pg 23.vb",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Module2 pg 23.vb",
+              "ToolTip": "C:\\Users\\Wajahat Traders\\Desktop\\Module2 pg 23.vb",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Module2 pg 23.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-05T17:17:30.517Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "cs program 1 pg23.vb",
+              "DocumentMoniker": "C:\\Users\\Wajahat Traders\\Desktop\\cs program 1 pg23.vb",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\cs program 1 pg23.vb",
+              "ToolTip": "C:\\Users\\Wajahat Traders\\Desktop\\cs program 1 pg23.vb",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\cs program 1 pg23.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-05T17:23:24.868Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

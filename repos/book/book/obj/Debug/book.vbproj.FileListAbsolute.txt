@@ -1,0 +1,11 @@
+C:\Users\Wajahat Traders\source\repos\book\book\bin\Debug\book.exe.config
+C:\Users\Wajahat Traders\source\repos\book\book\bin\Debug\book.exe
+C:\Users\Wajahat Traders\source\repos\book\book\bin\Debug\book.pdb
+C:\Users\Wajahat Traders\source\repos\book\book\bin\Debug\book.xml
+C:\Users\Wajahat Traders\source\repos\book\book\obj\Debug\book.vbproj.AssemblyReference.cache
+C:\Users\Wajahat Traders\source\repos\book\book\obj\Debug\book.Resources.resources
+C:\Users\Wajahat Traders\source\repos\book\book\obj\Debug\book.vbproj.GenerateResource.cache
+C:\Users\Wajahat Traders\source\repos\book\book\obj\Debug\book.vbproj.CoreCompileInputs.cache
+C:\Users\Wajahat Traders\source\repos\book\book\obj\Debug\book.exe
+C:\Users\Wajahat Traders\source\repos\book\book\obj\Debug\book.xml
+C:\Users\Wajahat Traders\source\repos\book\book\obj\Debug\book.pdb

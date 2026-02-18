@@ -1,0 +1,11 @@
+C:\Users\Wajahat Traders\source\repos\q 4 mocks\q 4 mocks\bin\Debug\q 4 mocks.exe.config
+C:\Users\Wajahat Traders\source\repos\q 4 mocks\q 4 mocks\bin\Debug\q 4 mocks.exe
+C:\Users\Wajahat Traders\source\repos\q 4 mocks\q 4 mocks\bin\Debug\q 4 mocks.pdb
+C:\Users\Wajahat Traders\source\repos\q 4 mocks\q 4 mocks\bin\Debug\q 4 mocks.xml
+C:\Users\Wajahat Traders\source\repos\q 4 mocks\q 4 mocks\obj\Debug\q 4 mocks.vbproj.AssemblyReference.cache
+C:\Users\Wajahat Traders\source\repos\q 4 mocks\q 4 mocks\obj\Debug\q_4_mocks.Resources.resources
+C:\Users\Wajahat Traders\source\repos\q 4 mocks\q 4 mocks\obj\Debug\q 4 mocks.vbproj.GenerateResource.cache
+C:\Users\Wajahat Traders\source\repos\q 4 mocks\q 4 mocks\obj\Debug\q 4 mocks.vbproj.CoreCompileInputs.cache
+C:\Users\Wajahat Traders\source\repos\q 4 mocks\q 4 mocks\obj\Debug\q 4 mocks.exe
+C:\Users\Wajahat Traders\source\repos\q 4 mocks\q 4 mocks\obj\Debug\q 4 mocks.xml
+C:\Users\Wajahat Traders\source\repos\q 4 mocks\q 4 mocks\obj\Debug\q 4 mocks.pdb

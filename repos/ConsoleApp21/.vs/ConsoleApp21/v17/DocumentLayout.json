@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Wajahat Traders\\source\\repos\\ConsoleApp21\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0AAE58FF-833E-407B-8E1B-571028B11418}|ConsoleApp21\\ConsoleApp21.vbproj|c:\\users\\wajahat traders\\desktop\\cs program p4\\module4 pg 33.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Module4 pg 33.vb",
+              "DocumentMoniker": "C:\\Users\\Wajahat Traders\\Desktop\\cs program p4\\Module4 pg 33.vb",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\cs program p4\\Module4 pg 33.vb",
+              "ToolTip": "C:\\Users\\Wajahat Traders\\Desktop\\cs program p4\\Module4 pg 33.vb",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\cs program p4\\Module4 pg 33.vb",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-08T16:28:22.742Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

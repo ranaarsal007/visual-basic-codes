@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Wajahat Traders\\source\\repos\\ConsoleApp31\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4EEAD497-C4CA-498F-BFD4-66CDB57C8E1C}|ConsoleApp31\\ConsoleApp31.vbproj|c:\\users\\wajahat traders\\source\\repos\\consoleapp31\\consoleapp31\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4EEAD497-C4CA-498F-BFD4-66CDB57C8E1C}|ConsoleApp31\\ConsoleApp31.vbproj|solutionrelative:consoleapp31\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Module1.vb",
+              "DocumentMoniker": "C:\\Users\\Wajahat Traders\\source\\repos\\ConsoleApp31\\ConsoleApp31\\Module1.vb",
+              "RelativeDocumentMoniker": "ConsoleApp31\\Module1.vb",
+              "ToolTip": "C:\\Users\\Wajahat Traders\\source\\repos\\ConsoleApp31\\ConsoleApp31\\Module1.vb",
+              "RelativeToolTip": "ConsoleApp31\\Module1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-10T10:39:27.978Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

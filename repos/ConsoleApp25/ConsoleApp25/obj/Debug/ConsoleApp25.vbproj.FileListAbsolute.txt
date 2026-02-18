@@ -1,0 +1,11 @@
+C:\Users\Wajahat Traders\source\repos\ConsoleApp25\ConsoleApp25\bin\Debug\ConsoleApp25.exe.config
+C:\Users\Wajahat Traders\source\repos\ConsoleApp25\ConsoleApp25\bin\Debug\ConsoleApp25.exe
+C:\Users\Wajahat Traders\source\repos\ConsoleApp25\ConsoleApp25\bin\Debug\ConsoleApp25.pdb
+C:\Users\Wajahat Traders\source\repos\ConsoleApp25\ConsoleApp25\bin\Debug\ConsoleApp25.xml
+C:\Users\Wajahat Traders\source\repos\ConsoleApp25\ConsoleApp25\obj\Debug\ConsoleApp25.vbproj.AssemblyReference.cache
+C:\Users\Wajahat Traders\source\repos\ConsoleApp25\ConsoleApp25\obj\Debug\ConsoleApp25.Resources.resources
+C:\Users\Wajahat Traders\source\repos\ConsoleApp25\ConsoleApp25\obj\Debug\ConsoleApp25.vbproj.GenerateResource.cache
+C:\Users\Wajahat Traders\source\repos\ConsoleApp25\ConsoleApp25\obj\Debug\ConsoleApp25.vbproj.CoreCompileInputs.cache
+C:\Users\Wajahat Traders\source\repos\ConsoleApp25\ConsoleApp25\obj\Debug\ConsoleApp25.exe
+C:\Users\Wajahat Traders\source\repos\ConsoleApp25\ConsoleApp25\obj\Debug\ConsoleApp25.xml
+C:\Users\Wajahat Traders\source\repos\ConsoleApp25\ConsoleApp25\obj\Debug\ConsoleApp25.pdb

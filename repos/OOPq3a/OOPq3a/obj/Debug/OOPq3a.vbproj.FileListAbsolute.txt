@@ -1,0 +1,4 @@
+C:\Users\Wajahat Traders\source\repos\OOPq3a\OOPq3a\obj\Debug\OOPq3a.vbproj.AssemblyReference.cache
+C:\Users\Wajahat Traders\source\repos\OOPq3a\OOPq3a\obj\Debug\OOPq3a.Resources.resources
+C:\Users\Wajahat Traders\source\repos\OOPq3a\OOPq3a\obj\Debug\OOPq3a.vbproj.GenerateResource.cache
+C:\Users\Wajahat Traders\source\repos\OOPq3a\OOPq3a\obj\Debug\OOPq3a.vbproj.CoreCompileInputs.cache

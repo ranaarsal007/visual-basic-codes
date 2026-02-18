@@ -1,0 +1,11 @@
+C:\Users\Wajahat Traders\source\repos\q4 vb\q4 vb\bin\Debug\q4 vb.exe.config
+C:\Users\Wajahat Traders\source\repos\q4 vb\q4 vb\bin\Debug\q4 vb.exe
+C:\Users\Wajahat Traders\source\repos\q4 vb\q4 vb\bin\Debug\q4 vb.pdb
+C:\Users\Wajahat Traders\source\repos\q4 vb\q4 vb\bin\Debug\q4 vb.xml
+C:\Users\Wajahat Traders\source\repos\q4 vb\q4 vb\obj\Debug\q4 vb.vbproj.AssemblyReference.cache
+C:\Users\Wajahat Traders\source\repos\q4 vb\q4 vb\obj\Debug\q4_vb.Resources.resources
+C:\Users\Wajahat Traders\source\repos\q4 vb\q4 vb\obj\Debug\q4 vb.vbproj.GenerateResource.cache
+C:\Users\Wajahat Traders\source\repos\q4 vb\q4 vb\obj\Debug\q4 vb.vbproj.CoreCompileInputs.cache
+C:\Users\Wajahat Traders\source\repos\q4 vb\q4 vb\obj\Debug\q4 vb.exe
+C:\Users\Wajahat Traders\source\repos\q4 vb\q4 vb\obj\Debug\q4 vb.xml
+C:\Users\Wajahat Traders\source\repos\q4 vb\q4 vb\obj\Debug\q4 vb.pdb

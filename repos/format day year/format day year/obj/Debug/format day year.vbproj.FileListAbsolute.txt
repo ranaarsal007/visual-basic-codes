@@ -1,0 +1,11 @@
+C:\Users\Wajahat Traders\source\repos\format day year\format day year\bin\Debug\format day year.exe.config
+C:\Users\Wajahat Traders\source\repos\format day year\format day year\bin\Debug\format day year.exe
+C:\Users\Wajahat Traders\source\repos\format day year\format day year\bin\Debug\format day year.pdb
+C:\Users\Wajahat Traders\source\repos\format day year\format day year\bin\Debug\format day year.xml
+C:\Users\Wajahat Traders\source\repos\format day year\format day year\obj\Debug\format day year.vbproj.AssemblyReference.cache
+C:\Users\Wajahat Traders\source\repos\format day year\format day year\obj\Debug\format_day_year.Resources.resources
+C:\Users\Wajahat Traders\source\repos\format day year\format day year\obj\Debug\format day year.vbproj.GenerateResource.cache
+C:\Users\Wajahat Traders\source\repos\format day year\format day year\obj\Debug\format day year.vbproj.CoreCompileInputs.cache
+C:\Users\Wajahat Traders\source\repos\format day year\format day year\obj\Debug\format day year.exe
+C:\Users\Wajahat Traders\source\repos\format day year\format day year\obj\Debug\format day year.xml
+C:\Users\Wajahat Traders\source\repos\format day year\format day year\obj\Debug\format day year.pdb
